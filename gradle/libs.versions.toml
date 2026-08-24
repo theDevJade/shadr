@@ -5,7 +5,7 @@ kotlinx-serialization = "1.7.3"
 snakeyaml = "2.2"
 # PlaceholderAPI is compileOnly and soft-depended on
 placeholderapi = "2.12.3"
-spotless = "8.9.0"
+spotless = "8.10.0"
 
 [libraries]
 snakeyaml = { module = "org.yaml:snakeyaml", version.ref = "snakeyaml" }
